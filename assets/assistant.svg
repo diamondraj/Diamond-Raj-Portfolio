@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <title>Code editor with a connected AI assistant</title>
+  <defs>
+    <radialGradient id="base" cx=".6" cy=".46" r=".75"><stop stop-color="#5527a0"/><stop offset=".6" stop-color="#291657"/><stop offset="1" stop-color="#110c2c"/></radialGradient>
+    <linearGradient id="editor" x1=".2" y1="0" x2=".9" y2="1"><stop stop-color="#2a2053"/><stop offset=".6" stop-color="#170f37"/><stop offset="1" stop-color="#18102f"/></linearGradient>
+    <linearGradient id="edge" x2=".7" y2="1"><stop stop-color="#e9ddff"/><stop offset=".27" stop-color="#b299ff"/><stop offset=".7" stop-color="#644395"/><stop offset="1" stop-color="#976cfa"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2=".96" y2=".95"><stop stop-color="#f8ccff"/><stop offset=".25" stop-color="#c782ff"/><stop offset=".55" stop-color="#8660f1"/><stop offset="1" stop-color="#4632ca"/></linearGradient>
+    <pattern id="dot" x="0" y="0" width="27" height="27" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#cdadff" opacity=".25"/></pattern>
+    <pattern id="code" x="0" y="0" width="5" height="28" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#a896f3" opacity=".35"/></pattern>
+    <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feDropShadow dx="2" dy="22" stdDeviation="22" flood-color="#08031d" flood-opacity=".76"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#base)"/>
+  <rect width="800" height="600" fill="url(#dot)"/>
+  <g stroke="#b796ff" stroke-width="1.5" opacity=".25">
+    <path d="M575 194C750 257 877 436 738 518C620 589 286 547 94 386C-22 290-10 152 107 112C253 61 549 114 686 304"/>
+    <circle cx="400" cy="300" r="272" stroke-dasharray="3 11"/>
+  </g>
+  <g transform="translate(126 114) rotate(-6 267 186)">
+    <rect x="37" y="-22" width="514" height="340" rx="26" fill="#4b3092" stroke="#9b82ed" stroke-width="2" opacity=".65"/>
+    <rect width="527" height="365" rx="26" fill="url(#editor)" stroke="url(#edge)" stroke-width="2.5" filter="url(#shadow)"/>
+    <path d="M0 64H524M62 64V364" stroke="#8b74c4" stroke-opacity=".4" stroke-width="1.5"/>
+    <g fill="#c9aaff"><circle cx="34" cy="33" r="7"/><circle cx="59" cy="33" r="7" opacity=".75"/><circle cx="84" cy="33" r="7" opacity=".45"/></g>
+    <path d="M141 28h117m-117 10h74" stroke="#a199db" stroke-width="5" stroke-linecap="round" opacity=".48"/>
+    <path d="m460 26-9 8 9 8m19-16 9 8-9 8m-7-20-5 22" stroke="#ccbcff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="25" y="88" width="15" height="244" fill="url(#code)"/>
+    <g stroke-linecap="round" stroke-width="10">
+      <path d="M96 102h29m18 0h126m28 0h72" stroke="#cb8aff"/>
+      <path d="M96 130h43m20 0h53" stroke="#77c5ff"/><path d="M231 130h68" stroke="#b298f3"/>
+      <path d="M129 170h83M129 198h54" stroke="#fc95c5"/>
+      <path d="M234 170h103M204 198h47" stroke="#9881f6"/>
+      <path d="M275 198h118M163 226h76" stroke="#75ceef"/>
+      <path d="M260 226h45" stroke="#efc4ff"/>
+      <path d="M128 267h26m20 0h65" stroke="#be9df3"/>
+      <path d="M259 267h124" stroke="#a896ff"/>
+      <path d="M128 295h67" stroke="#fc95c5"/><path d="M215 295h55" stroke="#82cefb"/>
+      <path d="M96 323h14" stroke="#c59cf7"/>
+    </g>
+    <rect x="80" y="151" width="5" height="89" rx="2.5" fill="#b390ff" opacity=".28"/>
+  </g>
+  <g transform="translate(516 318) rotate(10 87 87)">
+    <rect width="175" height="175" rx="46" fill="#7e40fe" opacity=".75" filter="url(#glow)"/>
+    <rect y="10" width="175" height="175" rx="46" fill="#42288f" stroke="#b79aff"/>
+    <rect width="175" height="175" rx="46" fill="url(#violet)" stroke="#e1cdff" stroke-width="2.8"/>
+    <rect x="7" y="7" width="161" height="161" rx="40" stroke="#fff" stroke-opacity=".23" stroke-width="1.6"/>
+    <g fill="#fff">
+      <path d="M78 40Q86 84 130 91Q86 98 78 143Q70 98 26 91Q70 84 78 40Z"/>
+      <path d="M126 23Q129 43 151 47Q129 51 126 72Q122 51 101 47Q122 43 126 23Z"/>
+      <path d="M128 114Q130 126 143 128Q130 131 128 144Q126 131 113 128Q126 126 128 114Z" opacity=".8"/>
+    </g>
+  </g>
+  <g fill="#f1eaff"><circle cx="99" cy="389" r="5"/><circle cx="650" cy="89" r="3"/><circle cx="698" cy="169" r="4"/><circle cx="345" cy="534" r="3"/></g>
+</svg>

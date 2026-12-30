@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <title>Four lithium-ion cells and circuit traces</title>
+  <defs>
+    <radialGradient id="base" cx=".48" cy=".5" r=".66"><stop stop-color="#0c5c70"/><stop offset=".66" stop-color="#082b40"/><stop offset="1" stop-color="#041729"/></radialGradient>
+    <pattern id="net" x="0" y="0" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 16 32 0 64 16 32 32Z" stroke="#66e9f8" opacity=".08" stroke-width="1.4"/></pattern>
+    <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#042d3f"/><stop offset=".08" stop-color="#227788"/><stop offset=".26" stop-color="#42c7c8"/><stop offset=".39" stop-color="#2893a1"/><stop offset=".64" stop-color="#0c5165"/><stop offset=".88" stop-color="#062538"/><stop offset="1" stop-color="#12617a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2="0"><stop stop-color="#79f9ff"/><stop offset=".46" stop-color="#58b6bc"/><stop offset="1" stop-color="#53ffe8"/></linearGradient>
+    <linearGradient id="metal" x2=".94" y2=".42"><stop stop-color="#ecffff"/><stop offset=".54" stop-color="#74b8c5"/><stop offset=".68" stop-color="#b1e2e7"/><stop offset="1" stop-color="#33788e"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#042642" stop-opacity="0"/><stop offset=".82" stop-color="#05233a" stop-opacity=".65"/><stop offset="1" stop-color="#061835" stop-opacity=".86"/></linearGradient>
+    <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="shadebox" x="-.4" y="-.3" width="1.8" height="2"><feDropShadow dx="-10" dy="16" stdDeviation="20" flood-color="#04101c" flood-opacity=".78"/></filter>
+    <g id="cell">
+      <path d="M-55 0 V228 a55 24 0 0 0 110 0 V0Z" fill="url(#wrap)" stroke="#79e7ed" stroke-opacity=".6" stroke-width="1.8"/>
+      <path d="M-55 0 V228 a55 24 0 0 0 110 0 V0Z" fill="url(#shade)"/>
+      <path d="M-54 212a54 23 0 0 0 108 0" stroke="#4dfff6" stroke-width="5" filter="url(#glow)"/>
+      <path d="M-54 212a54 23 0 0 0 108 0" stroke="#7effff" stroke-width="2.6"/>
+      <path d="M-54 29a54 23 0 0 0 108 0M-54 39a54 23 0 0 0 108 0" stroke="#80fff4" stroke-width="1.4" opacity=".55"/>
+      <path d="M-54 220a54 23 0 0 0 108 0" stroke="#74dcea" stroke-width="1" opacity=".5"/>
+      <ellipse rx="55" ry="24" fill="#156476" stroke="url(#rim)" stroke-width="2.8"/>
+      <ellipse rx="47" ry="20" fill="#052d42" stroke="#2a94a4" stroke-width="2.5"/>
+      <ellipse rx="38" ry="17" fill="url(#metal)"/>
+      <ellipse rx="29" ry="13" fill="#104a60"/>
+      <path d="M-19-9v9a19 9 0 1 0 38 0v-9Z" fill="url(#metal)" stroke="#99dbdf"/>
+      <ellipse cy="-9" rx="19" ry="8" fill="#caf7f4" stroke="#f7ffff" stroke-width="1.4"/>
+      <path d="m6 95-27 45h18l-6 37 29-51H2Z" fill="#acf8f6" opacity=".92"/>
+    </g>
+    <g id="trace" stroke-width="1.8" stroke="#54e5e1">
+      <path d="M0 45H116L247 110H413m17-52h111l130-64h93M96-48l150 77h111M-30-161H65l187 93h94m120-13h112l134-67h96"/>
+      <path d="M37 196H90l241-121m97 10 199 98h102M83 9H30l-40-20m829 43h-71l-93-45H511"/>
+      <g fill="#88fff3"><circle cx="116" cy="45" r="4"/><circle cx="96" cy="-48" r="4"/><circle cx="541" cy="58" r="4"/><circle cx="712" cy="-148" r="4"/><circle cx="90" cy="196" r="4"/><circle cx="627" cy="183" r="4"/><circle cx="83" cy="9" r="4"/><circle cx="748" cy="32" r="4"/></g>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="url(#base)"/><rect width="800" height="600" fill="url(#net)"/>
+  <use href="#trace" y="332" opacity=".6"/><use href="#trace" y="332" filter="url(#glow)"/>
+  <g filter="url(#shadebox)">
+    <path d="m174 401 211-99a35 32 0 0 1 30 0l211 99v22q0 9-13 16l-194 94q-19 9-38 0l-194-94q-13-7-13-16Z" fill="#051827" stroke="#417d95" stroke-width="2"/>
+    <path d="m184 387 196-94q20-10 40 0l196 94q24 13 0 26l-196 94q-20 10-40 0l-196-94q-24-13 0-26Z" fill="#0c3447" stroke="#63e2dd" stroke-width="2.4"/>
+    <path d="m181 425 199 96q20 10 40 0l199-96" stroke="#67fff4" stroke-width="2" opacity=".85"/>
+    <path d="m206 399 183-88q11-6 22 0l183 88-183 88q-11 6-22 0Z" fill="#041e2d" stroke="#1d7581" stroke-width="2"/>
+  </g>
+  <g filter="url(#shadebox)">
+    <use href="#cell" x="285" y="151"/><use href="#cell" x="401" y="96"/><use href="#cell" x="517" y="151"/><use href="#cell" x="401" y="206"/>
+  </g>
+</svg>
