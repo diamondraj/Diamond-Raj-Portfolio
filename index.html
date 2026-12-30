@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020416">
+  <meta name="description" content="Explore Diamond Tirthankar Raj’s work in software engineering, AI and data science, from a real-time meeting assistant to an EV battery monitoring system.">
+  <title>Diamond Tirthankar Raj · Software Engineering &amp; AI</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Diamond Tirthankar Raj · Software Engineering &amp; AI">
+  <meta property="og:description" content="Selected work in real-time transcription, AI-assisted development and electric vehicle battery monitoring.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Diamond Tirthankar Raj",
+    "alternateName": "Diamond Raj",
+    "sameAs": ["https://www.linkedin.com/in/diamondraj/", "https://github.com/diamondraj2574-cloud"],
+    "knowsAbout": ["Software engineering", "Artificial intelligence", "Data science", "Battery management systems"]
+  }
+  </script>
+  <link rel="icon" href="assets/gem.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Montserrat_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script defer src="field.js"></script>
+  <script defer src="main.js?v=4"></script>
+  <script defer src="network.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="x-icon" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  <symbol id="file-icon" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Zm0 0v6.5H20M8.4 13h7.2m-7.2 4h5.2"/></symbol>
+  <symbol id="github-icon" viewBox="0 0 24 24">
+    <path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.59.1.8-.25.8-.56v-2.16c-3.26.71-3.95-1.38-3.95-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.71.08-.71 1.18.09 1.8 1.2 1.8 1.2 1.04 1.79 2.73 1.27 3.4.97.11-.76.41-1.27.75-1.56-2.6-.3-5.34-1.3-5.34-5.78 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.48.12-3.09 0 0 .98-.32 3.22 1.2a11.24 11.24 0 0 1 5.86 0c2.24-1.52 3.22-1.2 3.22-1.2.64 1.61.24 2.79.12 3.09.75.82 1.2 1.87 1.2 3.15 0 4.5-2.74 5.48-5.35 5.77.42.36.8 1.08.8 2.18v3.18c0 .31.21.67.8.56A11.7 11.7 0 0 0 12 .6Z"/>
+  </symbol>
+  <symbol id="linkedin-icon" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.45 2A1.55 1.55 0 0 1 22 3.55v16.9A1.55 1.55 0 0 1 20.45 22H3.55A1.55 1.55 0 0 1 2 20.45V3.55A1.55 1.55 0 0 1 3.55 2h16.9ZM8.03 9.59H5.06V19h2.97V9.59ZM6.55 4.91a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44ZM19 13.82c0-2.55-.56-4.52-3.55-4.52a3.12 3.12 0 0 0-2.83 1.56h-.04V9.59H9.74V19h2.96v-4.66c0-1.23.23-2.41 1.76-2.41 1.5 0 1.52 1.4 1.52 2.49V19H19v-5.18Z"/></symbol>
+</svg>
+
+<a class="skip" href="#about">Skip to content</a>
+<header>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#home" class="brand" aria-label="Home"><img alt="" src="assets/gem.svg" width="26" height="25"></a>
+    <a class="quick-resume" href="assets/Diamond-Tirthankar-Raj-Resume.pdf" aria-label="View résumé" data-panel="resume-panel" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#file-icon"/></svg>Résumé</a>
+    <button type="button" class="toggle" aria-controls="links" aria-expanded="false"><span>Menu</span><i class="hamburger" aria-hidden="true"></i></button>
+    <ul class="nav-links" id="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section id="home" class="hero" aria-labelledby="name">
+    <canvas aria-hidden="true" id="sky"></canvas>
+    <canvas aria-hidden="true" id="field"></canvas>
+    <div class="intro">
+      <h1 id="name"><span class="name-line">Diamond</span> <span class="name-line">Raj</span></h1>
+      <p class="role">Software Engineer Intern</p>
+      <p class="tagline">I build AI tools for meetings and code.</p>
+    </div>
+    <a href="#about" aria-label="Scroll to About" class="scroll-cue"><span class="mouse" aria-hidden="true"></span></a>
+  </section>
+  <section class="panel about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-layout">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title" class="headline">From circuits<br> <span>to code.</span></h2>
+          <div class="actions">
+            <a class="button solid" href="assets/Diamond-Tirthankar-Raj-Resume.pdf" target="_blank" rel="noopener" download="Diamond-Tirthankar-Raj-Resume.pdf" data-direct-download>
+              <svg class="icon" aria-hidden="true"><use href="#file-icon"/></svg>Download résumé
+            </a>
+            <a class="button" href="https://www.linkedin.com/in/diamondraj/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#linkedin-icon"/></svg>LinkedIn
+            </a>
+          </div>
+          <p class="save-note" hidden>Need another way to save it? <a href="assets/Diamond-Tirthankar-Raj-Resume.pdf" data-panel="resume-panel" aria-haspopup="dialog">View résumé</a></p>
+        </div>
+        <div class="bio">
+          <p>I’m <strong>Diamond Tirthankar Raj</strong>, a final-year Electrical and Electronics Engineering student at Sir M. Visvesvaraya Institute of Technology in Bengaluru. I’ll graduate in 2027.</p>
+          <p>My favourite part of engineering is deciding what to do with a signal. In our battery project, a difference in charge tells the controller when to move energy between cells. In StandNote.AI, a spoken commitment becomes a written action item.</p>
+          <p>I’ve also helped international clients analyse their businesses and plan their next steps through my freelance work on Fiverr.</p>
+
+        </div>
+      </div>
+      <div class="experience">
+        <h3>Experience</h3>
+        <ul class="positions">
+          <li><div><strong>Junior Software Developer Intern</strong><span>Edutainer · Offer confirmed</span></div><span>Dec 2026</span></li>
+          <li><div><strong>Data Science Intern</strong><span>Cognifyz Technologies</span></div><span>Oct – Nov 2026</span></li>
+          <li><div><strong>Digital Marketing Intern</strong><span>Bleep Education LLP</span></div><span>Apr – May 2026</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel projects" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projects-title" class="headline">Selected <span>projects</span></h2>
+      </div>
+      <div class="showcase">
+        <article class="project">
+          <button class="art" data-project="standnote" type="button" aria-label="Explore StandNote.AI" aria-haspopup="dialog">
+            <img src="assets/standnote.svg" width="800" height="600" alt="A speech waveform becomes a transcript" loading="lazy">
+          </button>
+          <div>
+            <h3>StandNote.AI</h3>
+            <p class="description">I built a Chrome extension that transcribes meetings in real time. It turns the conversation into a summary, action items and key insights, so participants can find their commitments without replaying the meeting.</p>
+            <ul class="tech" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>Whisper</li><li>Ollama</li><li>WebSockets</li></ul>
+            <div class="actions">
+              <button class="button" data-project="standnote" type="button" aria-haspopup="dialog" aria-label="View project, StandNote.AI">View project</button>
+              <a class="button" href="https://github.com/diamondraj2574-cloud/StandNote-AI" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <button class="art" data-project="assistant" type="button" aria-label="Explore the AI Code Assistant" aria-haspopup="dialog">
+            <img src="assets/assistant.svg" width="800" height="600" alt="A code editor and its AI assistant" loading="lazy">
+          </button>
+          <div>
+            <h3>AI Code Assistant</h3>
+            <p class="description">I built an assistant that explains how files in a GitHub repository fit together. It handles codebases with over 100 files and creates personalised learning roadmaps for more than 50 industries.</p>
+            <ul class="tech" aria-label="Technologies"><li>Next.js</li><li>Node.js</li><li>LangChain</li><li>OpenRouter</li><li>GitHub REST API</li></ul>
+            <div class="actions"><button class="button" data-project="assistant" type="button" aria-haspopup="dialog" aria-label="View project, AI Code Assistant">View project</button></div>
+          </div>
+        </article>
+        <article class="project">
+          <button class="art" data-project="battery" type="button" aria-label="Explore the EV Battery Management System" aria-haspopup="dialog">
+            <img src="assets/bms.svg" width="800" height="600" alt="A four-cell lithium-ion pack on a circuit board" loading="lazy">
+          </button>
+          <div>
+            <h3>EV Battery Management System</h3>
+            <p class="description">I worked on a prototype that monitors voltage, current and temperature in an EV battery pack. In a separate four-cell simulation, our team cut the gap in state of charge from 60 to 0.98 percentage points.</p>
+            <ul class="tech" aria-label="Technologies"><li>ESP32</li><li>Arduino Mega</li><li>Embedded C</li><li>Simulink</li><li>Proteus</li></ul>
+            <div class="actions"><button class="button" data-project="battery" type="button" aria-haspopup="dialog" aria-label="View project, EV Battery Management System">View project</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="panel approach" aria-labelledby="approach-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Approach</p>
+        <h2 class="headline" id="approach-title">How I <span>work</span></h2>
+      </div>
+      <div class="methods">
+        <details class="method">
+          <summary>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg>
+            <span class="method-title">Start with a question</span>
+            <span class="method-text">I ask what decision someone needs to make and what information would help them make it.</span>
+          </summary>
+          <p class="example">For StandNote.AI, I started with “What did I agree to do?” I gave action items their own list so they’re easy to find after a meeting.</p>
+        </details>
+        <details class="method">
+          <summary>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8 12 3Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg>
+            <span class="method-title">Trace the data</span>
+            <span class="method-text">I follow data from its source to the screen and check what changes along the way.</span>
+          </summary>
+          <p class="example">For the code assistant, that means tracing which files the GitHub API retrieves and what context reaches the language model.</p>
+        </details>
+        <details class="method">
+          <summary>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M6 14l4-5 4 3 6-8M16 17l2 2 4-5"/></svg>
+            <span class="method-title">Check the result</span>
+            <span class="method-text">I choose a measure of success and compare the starting point with the result.</span>
+          </summary>
+          <p class="example">We set a target of one percentage point between the fullest and emptiest cells. In simulation, that gap fell from 60 to 0.98 percentage points.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="panel skills" aria-labelledby="skills-title">
+    <div class="wrap section-head">
+      <h2 class="headline" id="skills-title">Skills</h2>
+    </div>
+    <div class="ribbon" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 4l-4 16"/></svg>Languages</h3><ul><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>SQL</li></ul></div>
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.1M9 6.5h.1M6 13h6M6 16h3"/></svg>Web &amp; APIs</h3><ul><li>React</li><li>Next.js</li><li>Node.js</li><li>FastAPI</li><li>WebSockets</li><li>REST APIs</li></ul></div>
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h4m8 0h4M12 4v4m0 8v4M6.3 6.3l2.9 2.9m5.6 5.6 2.9 2.9M6.3 17.7l2.9-2.9m5.6-5.6 2.9-2.9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="10"/></svg>AI &amp; machine learning</h3><ul><li>TensorFlow</li><li>PyTorch</li><li>LangChain</li><li>Whisper</li><li>Ollama</li><li>Claude</li><li>OpenAI</li><li>Prompt engineering</li><li>RAG</li></ul></div>
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5m0 7a8 3 0 0 1-16 0"/></svg>Data &amp; analytics</h3><ul><li>MySQL</li><li>MongoDB</li><li>Power BI</li><li>Tableau</li><li>Excel</li><li>Google Sheets</li></ul></div>
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21h16M2 4h20v13H2ZM6 11h2l2-4 3 7 2-5 1 2h2"/></svg>Tools &amp; simulation</h3><ul><li>Git</li><li>GitHub</li><li>VS Code</li><li>Vercel</li><li>MATLAB</li><li>Simulink</li><li>Proteus</li></ul></div>
+      <div class="skill-row"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>Computer science</h3><ul><li>Data structures and algorithms</li><li>Object-oriented programming</li><li>Operating systems</li><li>Database systems</li><li>Computer networks</li><li>System design</li></ul></div>
+      <details class="credentials">
+        <summary>Certifications &amp; achievements</summary>
+        <ul>
+          <li><strong>Oracle</strong><span>OCI AI Foundations Associate and Generative AI Professional</span></li>
+          <li><strong>Google</strong><span>AI Essentials and Prompting Essentials</span></li>
+          <li><strong>Microsoft</strong><span>Analysis and Visualization of Data with Power BI</span></li>
+          <li><strong>IBM</strong><span>Introduction to Data Engineering</span></li>
+          <li><strong>MathWorks</strong><span>MATLAB Power Systems Simulation Onramp and Simscape Battery Onramp</span></li>
+          <li><strong>JPMorganChase</strong><span>Software Engineering Job Simulation</span></li>
+          <li><strong>LeetCode</strong><span>Solved 100+ data structures and algorithms problems in Java</span></li>
+          <li><strong>IEEE conference paper</strong><span>Lithium-ion battery management with active cell balancing and health monitoring, October 2026</span></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+  <section id="contact" class="panel contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 class="headline" id="contact-title">Let’s<br> <span>connect</span></h2>
+        <p class="contact-copy">I’m looking for internships in software engineering, data science and AI. If your team is hiring or you’d like to talk about a project, I’d love to hear from you.</p>
+        <div class="location">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Bengaluru, India
+          <time id="india-time">IST</time>
+        </div>
+        <a class="phone-link" href="tel:+917903548864"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.1 1 .35 1.97.7 2.92a2 2 0 0 1-.45 2.1L8.1 10a16 16 0 0 0 5.9 5.9l1.27-1.25a2 2 0 0 1 2.1-.45c.95.35 1.92.6 2.92.7a2 2 0 0 1 1.71 2Z"/></svg>+91 79035 48864</a>
+        <div class="email-row">
+          <a class="email-link" href="mailto:workdiamondraj@gmail.com" data-panel="email-panel" aria-haspopup="dialog">workdiamondraj@gmail.com</a>
+          <button class="copy-btn" type="button" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></svg></button>
+          <span role="status" class="copy-feedback"></span>
+        </div>
+      </div>
+      <div class="network">
+        <canvas id="globe" aria-hidden="true"></canvas>
+        <span class="drag-label" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="8.5" stroke-opacity=".6"/></svg>Drag to rotate</span>
+        <a class="github" href="https://github.com/diamondraj2574-cloud" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>GitHub</a>
+        <a class="linkedin" href="https://www.linkedin.com/in/diamondraj/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin-icon"/></svg>LinkedIn</a>
+        <a class="mail" href="mailto:workdiamondraj@gmail.com" data-panel="email-panel" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a class="resume" href="assets/Diamond-Tirthankar-Raj-Resume.pdf" data-panel="resume-panel" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#file-icon"/></svg>Résumé</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Diamond Tirthankar Raj</span><a href="assets/Diamond_Raj_Portfolio.pdf" download="Diamond_Raj_Portfolio.pdf"><svg class="icon" aria-hidden="true"><use href="#file-icon"/></svg>Portfolio PDF</a><a href="#home"><img src="assets/gem.svg" width="19" height="19" alt="">Back to top</a></div></footer>
+<dialog id="standnote" aria-labelledby="meeting-title">
+  <div class="dialog-toolbar"><h2 id="meeting-title">StandNote.AI</h2><button type="button" class="close-btn" aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#x-icon"/></svg></button></div>
+  <div class="detail-body">
+    <p>I built a pipeline that streams audio from a React interface to a FastAPI backend over WebSockets. Whisper transcribes the conversation, and a language model running through Ollama turns it into notes.</p>
+    <h3>Sample meeting</h3>
+    <p>Switch between the conversation and the three kinds of notes it produces.</p>
+    <div class="example-tabs">
+      <div class="choices" role="group" aria-label="Sample meeting output">
+        <button type="button" aria-pressed="true" aria-controls="transcript">Transcript</button>
+        <button type="button" aria-pressed="false" aria-controls="summary">Summary</button>
+        <button type="button" aria-pressed="false" aria-controls="tasks">Action items</button>
+        <button type="button" aria-pressed="false" aria-controls="insights">Insights</button>
+      </div>
+      <div class="output" aria-live="polite">
+        <div id="transcript"><p><strong>Mira</strong> &nbsp;“Let’s move the demo to Friday. I’ll update the invite today.”</p><p><strong>Arun</strong> &nbsp;“That gives me Thursday to finish the audio tests. I’ll share the results that evening.”</p></div>
+        <div id="summary" hidden><p>The demo is now on Friday. Arun will finish audio testing on Thursday, and Mira will update the calendar invite.</p></div>
+        <div id="tasks" hidden><p><strong>Mira</strong> &nbsp;Update the invite today.</p><p><strong>Arun</strong> &nbsp;Finish audio tests on Thursday and share the results that evening.</p></div>
+        <div id="insights" hidden><p>Moving the demo to Friday leaves one day for audio testing. The team will have the results the evening before the demo.</p></div>
+      </div>
+    </div>
+    <div class="actions"><a class="button" href="https://github.com/diamondraj2574-cloud/StandNote-AI" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>View on GitHub</a></div>
+  </div>
+</dialog>
+<dialog id="assistant" aria-labelledby="assistant-title">
+  <div class="dialog-toolbar"><h2 id="assistant-title">AI Code Assistant</h2><button type="button" class="close-btn" aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#x-icon"/></svg></button></div>
+  <div class="detail-body">
+    <p>I used the GitHub REST API to retrieve repository files. With LangChain and OpenRouter, the assistant can find relevant code and use it to explain how different parts of a project work together.</p>
+    <h3>Example question</h3>
+    <p>When does this Python function tell the controller to start balancing a battery pack?</p>
+    <div class="example-tabs">
+      <div class="choices" role="group" aria-label="Code example">
+        <button type="button" aria-pressed="true" aria-controls="code">Code</button>
+        <button type="button" aria-pressed="false" aria-controls="explanation">Explanation</button>
+      </div>
+      <div class="output" aria-live="polite">
+        <div id="code"><pre><code><b>def</b> <i>should_balance</i>(levels):
+    gap = max(levels) - min(levels)
+    <b>return</b> gap &gt; 1</code></pre></div>
+        <div id="explanation" hidden><p>The function compares the highest and lowest charge levels. It returns true when the difference is greater than one percentage point. A gap of exactly one point leaves balancing off.</p></div>
+      </div>
+    </div>
+    <h3>Personalised roadmaps</h3>
+    <p>The assistant also generates learning paths tailored to roles across more than 50 industries.</p>
+  </div>
+</dialog>
+<dialog id="battery" aria-labelledby="ev-title">
+  <div class="dialog-toolbar"><h2 id="ev-title">EV Battery Management System</h2><button type="button" class="close-btn" aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#x-icon"/></svg></button></div>
+  <div class="detail-body">
+    <p>I worked on the embedded system that monitors a lithium-ion pack. In a separate simulation, our team modelled four cells in MATLAB and Simulink to study how to balance their charge.</p>
+    <h3>Cell balancing simulation</h3>
+    <p>A single inductor transfers energy from the fullest cell to the least charged one. The controller stops when the gap is at most one percentage point.</p>
+    <div class="example-tabs">
+      <div class="choices" role="group" aria-label="Simulated cell charge">
+        <button type="button" aria-pressed="true" aria-controls="before" aria-label="0 seconds">0 s</button>
+        <button type="button" aria-pressed="false" aria-controls="middle" aria-label="95 seconds">95 s</button>
+        <button type="button" aria-pressed="false" aria-controls="after" aria-label="200 seconds">200 s</button>
+      </div>
+      <div class="output" aria-live="polite">
+        <div id="before">
+          <ul class="cell-list" aria-label="State of charge at 0 s">
+            <li>Cell 1<span style="--value:80%"></span>80%</li>
+            <li>Cell 2<span style="--value:60%"></span>60%</li>
+            <li>Cell 3<span style="--value:40%"></span>40%</li>
+            <li>Cell 4<span style="--value:20%"></span>20%</li>
+          </ul>
+          <p>Charge gap of <strong>60 percentage points</strong></p>
+          <p>Cell 1 supplies energy to Cell 4.</p>
+        </div>
+        <div id="middle" hidden>
+          <ul class="cell-list" aria-label="State of charge at 95 s">
+            <li>Cell 1<span style="--value:59.80%"></span>59.80%</li>
+            <li>Cell 2<span style="--value:60.00%"></span>60.00%</li>
+            <li>Cell 3<span style="--value:40.00%"></span>40.00%</li>
+            <li>Cell 4<span style="--value:39.90%"></span>39.90%</li>
+          </ul>
+          <p>Charge gap of <strong>20.10 percentage points</strong></p>
+          <p>Cells 1 and 2 now take turns supplying Cells 3 and 4.</p>
+        </div>
+        <div id="after" hidden>
+          <ul class="cell-list" aria-label="State of charge at 200 s">
+            <li>Cell 1<span style="--value:48.17%"></span>48.17%</li>
+            <li>Cell 2<span style="--value:48.20%"></span>48.20%</li>
+            <li>Cell 3<span style="--value:49.13%"></span>49.13%</li>
+            <li>Cell 4<span style="--value:49.15%"></span>49.15%</li>
+          </ul>
+          <p>Charge gap of <strong>0.98 percentage points</strong></p>
+          <p>The gap is below one percentage point, so balancing stops.</p>
+        </div>
+      </div>
+    </div>
+    <p class="model-note">We scaled each cell to 0.005 Ah to speed up the simulation. These times apply only to that model.</p>
+  </div>
+</dialog>
+<dialog id="resume-panel" aria-labelledby="resume-title" class="document-dialog">
+  <div class="dialog-toolbar"><h2 id="resume-title">Résumé</h2><button type="button" class="close-btn" aria-label="Close résumé"><svg class="icon" aria-hidden="true"><use href="#x-icon"/></svg></button></div>
+  <div class="file-actions">
+    <a class="button solid" href="assets/Diamond-Tirthankar-Raj-Resume.pdf" download="Diamond-Tirthankar-Raj-Resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+    <a class="button" href="assets/Diamond-Tirthankar-Raj-Resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+    <button type="button" class="button share-file" hidden>Share PDF</button>
+    <span class="file-info">1 page · 126 KB</span>
+  </div>
+  <p class="document-help" role="status" hidden>To save a copy, choose Open PDF and use your browser’s download or share menu.</p>
+  <div class="detail-body">
+    <button class="resume-sheet" type="button" aria-label="Zoom in on résumé" aria-pressed="false"><img width="1314" height="1700" src="assets/resume-preview.png" alt="Diamond Tirthankar Raj’s résumé. Open the PDF for selectable text and contact links." loading="lazy"></button>
+  </div>
+</dialog>
+<dialog id="email-panel" aria-labelledby="email-title">
+  <div class="dialog-toolbar"><h2 id="email-title">Email Diamond</h2><button type="button" class="close-btn" aria-label="Close email options"><svg class="icon" aria-hidden="true"><use href="#x-icon"/></svg></button></div>
+  <div class="detail-body">
+    <div class="address-block"><span class="address">workdiamondraj@gmail.com</span><button class="copy-address" type="button">Copy</button></div>
+    <p class="copy-result" role="status"></p>
+    <div class="choices-mail">
+      <a class="button solid" target="_blank" rel="noopener noreferrer" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=workdiamondraj%40gmail.com">Gmail</a>
+      <a class="button" target="_blank" rel="noopener noreferrer" href="https://outlook.live.com/mail/0/deeplink/compose?to=workdiamondraj%40gmail.com">Outlook</a>
+      <a class="button" href="mailto:workdiamondraj@gmail.com" target="_blank" rel="noopener">Email app</a>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
