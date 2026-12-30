@@ -410,24 +410,13 @@ footer .icon{color:#a4c2ff;width:1.05rem;height:1.05rem}
 }
 @media(prefers-reduced-motion:reduce){.ribbon{display:none}}
 
-/* Contact and document actions work without a PDF plug-in or a default mail client. */
-.save-note,.document-help,.copy-result{font-size:.9rem;line-height:1.55;color:var(--muted)}
-.save-note{margin-top:1rem}
-.save-note a,.copy-address{color:#b2ccff;text-decoration:underline;text-underline-offset:.2em}
-.document-dialog[open]{max-width:min(94vw,51rem);width:94vw;max-height:92dvh}
-.document-dialog .dialog-toolbar,#email-panel .dialog-toolbar{padding:1.12rem 1.4rem;border:0}
-.document-dialog .dialog-toolbar h2,#email-panel .dialog-toolbar h2{font-size:clamp(1.35rem,3vw,1.8rem)}
-.file-actions,.choices-mail{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
-.file-actions{flex:none;padding:0 1.4rem 1.15rem}
-.file-actions .button,.choices-mail .button{padding:.7rem 1.04rem;min-height:2.7rem}
-.file-actions .button[hidden]{display:none}
-.file-info{margin-left:auto;color:var(--muted);font-size:.9rem}
-.document-help{margin:0 1.4rem 1.08rem}
-.document-dialog .detail-body{padding:0;overflow:auto;scroll-behavior:auto}
-.resume-sheet{display:block;width:100%;cursor:zoom-in;background:#fff}
-.resume-sheet[aria-pressed=true]{width:max(165%,48rem);cursor:zoom-out}
-.resume-sheet img{display:block;width:100%;height:auto}
-.resume-sheet:focus-visible{outline-offset:-3px;outline-color:#395eed}
+/* Contact options */
+.copy-result{font-size:.9rem;line-height:1.55;color:var(--muted)}
+.copy-address{color:#b2ccff;text-decoration:underline;text-underline-offset:.2em}
+#email-panel .dialog-toolbar{padding:1.12rem 1.4rem;border:0}
+#email-panel .dialog-toolbar h2{font-size:clamp(1.35rem,3vw,1.8rem)}
+.choices-mail{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
+.choices-mail .button{padding:.7rem 1.04rem;min-height:2.7rem}
 #email-panel[open]{max-width:min(92vw,30rem)}
 #email-panel .detail-body{padding:.15rem 1.4rem 1.6rem}
 #email-panel .address-block{display:flex;align-items:center;gap:.7rem;justify-content:space-between;padding:.88rem 1rem;border-radius:.75rem;background:#050924;border:1px solid var(--border);flex-wrap:wrap}
@@ -438,16 +427,10 @@ footer .icon{color:#a4c2ff;width:1.05rem;height:1.05rem}
 .choices-mail{margin-top:1.16rem}
 .choices-mail .button{flex:auto}
 @media(max-width:540px){
-  .document-dialog .dialog-toolbar,#email-panel .dialog-toolbar{padding:.8rem 1rem}
-  .file-actions{padding:0 .85rem .82rem;gap:.45rem}
-  .file-info{display:none}
-  .file-actions .button{font-size:.875rem;padding:.55rem .72rem;flex:auto}
-  .share-file{min-width:100%}
+  #email-panel .dialog-toolbar{padding:.8rem 1rem}
   #email-panel .detail-body{padding:.1rem 1rem 1.25rem}
   #email-panel .address-block{gap:.4rem;padding:.65rem .75rem}
   .choices-mail{gap:.5rem}
   .choices-mail .button{padding:.74rem .8rem}
-  .document-help{margin:0 .9rem .75rem}
 }
 @media(max-width:375px){.address{font-size:.91rem}}
-@media(max-height:460px){.file-info,.document-help{display:none}.share-file{display:none}.file-actions{padding-bottom:.55rem}.document-dialog .dialog-toolbar{padding-block:.48rem}}

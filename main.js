@@ -69,7 +69,7 @@ document.querySelectorAll('dialog').forEach(panel=>{
   });
 });
 
-// Keep a plain PDF link and a mail link available even without JavaScript.
+// Keep the mail link usable without JavaScript.
 for (const anchor of document.querySelectorAll('[data-panel]')) {
   const panel = document.getElementById(anchor.dataset.panel);
   anchor.addEventListener('click', event => {
@@ -99,48 +99,6 @@ function copyControl(button, source, result) {
 }
 copyControl(document.querySelector('.copy-btn'),document.querySelector('.email-link'),document.querySelector('.copy-feedback'));
 copyControl(document.querySelector('.copy-address'),document.querySelector('.address'),document.querySelector('.copy-result'));
-
-const resumePanel = document.getElementById('resume-panel');
-const sheet = resumePanel.querySelector('.resume-sheet');
-const viewer = sheet.parentElement;
-const saveButton = resumePanel.querySelector('[download]');
-const saveHelp = resumePanel.querySelector('.document-help');
-const share = resumePanel.querySelector('.share-file');
-const saveNote = document.querySelector('.save-note');
-document.querySelector('[data-direct-download]').addEventListener('click',()=>saveNote.hidden=false);
-saveButton.addEventListener('click',()=>saveHelp.hidden=false);
-function zoomDocument(zoomed) {
-  sheet.setAttribute('aria-pressed', String(zoomed));
-  sheet.setAttribute('aria-label', zoomed ? 'Zoom out of résumé' : 'Zoom in on résumé');
-}
-sheet.addEventListener('click', event => {
-  const rect = sheet.getBoundingClientRect();
-  const x = event.detail ? (event.clientX-rect.left)/rect.width : .5;
-  const y = event.detail ? (event.clientY-rect.top)/rect.height : .5;
-  const zoomed = sheet.getAttribute('aria-pressed') !== 'true';
-  zoomDocument(zoomed);
-  viewer.scrollLeft = zoomed ? x*sheet.clientWidth-viewer.clientWidth/2 : 0;
-  viewer.scrollTop = zoomed ? y*sheet.clientHeight-viewer.clientHeight/2 : 0;
-});
-resumePanel.addEventListener('close',()=>{zoomDocument(false);saveHelp.hidden=true;});
-if (navigator.share && navigator.canShare && typeof File !== 'undefined') {
-  let localPDF;
-  resumePanel.addEventListener('toggle',async()=>{
-    if (!resumePanel.open || localPDF) return;
-    try {
-      const result = await fetch(saveButton.href);
-      if (!result.ok) return;
-      const data = await result.blob();
-      if (await data.slice(0,5).text() !== '%PDF-') return;
-      localPDF = new File([data],saveButton.download,{type:'application/pdf'});
-      if (navigator.canShare({files:[localPDF]})) share.hidden=false;
-    } catch { /* The direct file links still work when file sharing is unavailable. */ }
-  });
-  share.addEventListener('click',async()=>{
-    try { await navigator.share({title:'Diamond Tirthankar Raj – Résumé',files:[localPDF]}); }
-    catch(err) { if (err.name !== 'AbortError') saveHelp.hidden=false; }
-  });
-}
 
 for (const example of document.querySelectorAll('.example-tabs')) {
   const choices = Array.from(example.querySelectorAll('button[aria-controls]'));
