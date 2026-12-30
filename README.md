@@ -1,6 +1,6 @@
 # Diamond Tirthankar Raj · Engineering Portfolio
 
-[**View live portfolio ↗**](https://diamond-raj.vercel.app/) · [Résumé](assets/Diamond-Tirthankar-Raj-Resume.pdf) · [One-page portfolio](assets/Diamond_Raj_Portfolio.pdf)
+[**View live portfolio ↗**](https://diamond-raj.vercel.app/) · [Résumé](https://drive.google.com/drive/folders/1dSnYzU410GgaLNMToRUWBVe4cQZZ2IUt) · [One-page portfolio](assets/Diamond_Raj_Portfolio.pdf)
 
 I built this site to show how my projects work. You can turn a sample meeting into assigned tasks, explore a Python function, and follow a four-cell battery pack as its charge levels converge.
 
@@ -60,4 +60,4 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). On Windows, you can replace
 
 ## 👨‍💻 Author
 
-**Diamond Tirthankar Raj** · [GitHub](https://github.com/diamondraj2574-cloud) · [LinkedIn](https://www.linkedin.com/in/diamondraj/)
+**Diamond Tirthankar Raj** · [GitHub](https://github.com/diamondraj) · [LinkedIn](https://www.linkedin.com/in/diamondraj/)
