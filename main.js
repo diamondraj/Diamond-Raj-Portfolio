@@ -69,6 +69,56 @@ document.querySelectorAll('dialog').forEach(panel=>{
   });
 });
 
+// Each card links directly to its image when a dialog is unavailable.
+(() => {
+  const group = document.getElementById('certifications');
+  const viewer = document.getElementById('cert-viewer');
+  if (!group || !viewer) return;
+  const showLinkedSection = () => {
+    if (location.hash === '#certifications') group.open = true;
+  };
+  showLinkedSection();
+  window.addEventListener('hashchange', showLinkedSection);
+
+  const cards = Array.from(group.querySelectorAll('.cert-card'));
+  if (!viewer.showModal || !cards.length) return;
+  const image = viewer.querySelector('.cert-stage img');
+  const title = viewer.querySelector('#cert-title');
+  const byline = viewer.querySelector('.cert-byline');
+  const full = viewer.querySelector('a');
+  const count = viewer.querySelector('.cert-count');
+  let active = 0;
+  function display(index) {
+    active = (index + cards.length) % cards.length;
+    const card = cards[active];
+    title.textContent = card.querySelector('strong').textContent;
+    byline.textContent = Array.from(card.querySelectorAll('.cert-info span'), el => el.textContent).join(' · ');
+    count.textContent = (active + 1) + ' / ' + cards.length;
+    image.alt = card.querySelector('img').alt;
+    image.src = card.href;
+    full.href = card.href;
+  }
+  cards.forEach((card, index) => {
+    card.setAttribute('aria-haspopup', 'dialog');
+    card.setAttribute('aria-controls', viewer.id);
+    card.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      display(index);
+      viewer.showModal();
+    });
+  });
+  viewer.querySelectorAll('[data-step]').forEach(button => {
+    button.addEventListener('click', () => display(active + Number(button.dataset.step)));
+  });
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      display(active + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+})();
+
 // Keep the mail link usable without JavaScript.
 for (const anchor of document.querySelectorAll('[data-panel]')) {
   const panel = document.getElementById(anchor.dataset.panel);
